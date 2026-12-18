@@ -24,10 +24,10 @@ button {
     border-radius: 8px;
     cursor: pointer;
     font-size: 18px;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 button:hover {
     background-color: #1d4ed8;
-    transform: scale(1.05);
+    transform: scale(1.1);
 }
